@@ -53,9 +53,13 @@ MONGO_INITDB_ROOT_PASSWORD=Test
 
 #optional for email service
 API_HOST=example.com
-EMAIL_FROM=test@example.com
+EMAIL_ADMIN=admin@example.com
+EMAIL_FROM=noreply@example.com
 EMAIL_HOST=smtp.example.com
 EMAIL_PORT=25
+EMAIL_USER=smtpuser
+EMAIL_PASS=smtppass
+EMAIL_VERIFY=[NONE, USER, ADMIN]
 
 ```
 
@@ -65,9 +69,17 @@ EMAIL_PORT=25
 
 If you wish to enable email validation on your Pretzel instance, the following environment variable configuration is required:
 - `API_HOST`: To populate email link callbacks, such as password reset requests, and email address confirmations. **Assign the IP address or domain name where the Pretzel instance will be accessed.** Note that `API_PORT_EXT` is added to `API_HOST` when building the callback URL, so the port does not need to be specified here again.
-- `EMAIL_FROM`: To populate email sender data in password reset requests, and email address confirmations. **Assign an email address you wish to act**
+- `EMAIL_ADMIN`: To receive email address confirmations if `EMAIL_VERIFY=ADMIN`. **Assign an email address you wish to act as the recipient for verification emails on your Pretzel instance.**
+- `EMAIL_FROM`: To populate email sender data in password reset requests, and email address confirmations. **Assign an email address you wish to act as the sender for emails on your Pretzel instance.**
 - `EMAIL_HOST`: Email server for outgoing mail from the Pretzel instance. **Assign an SMTP server accessible by the Pretzel instance.**
-- `EMAIL_HOST`: Email server port for outgoing mail from the Pretzel instance. **Assign the port of the SMTP server accessible by the Pretzel instance.**
+- `EMAIL_PORT`: Email server port for outgoing mail from the Pretzel instance. **Assign the port of the SMTP server accessible by the Pretzel instance.**
+- `EMAIL_USER` / `EMAIL_PASS`: Email server username and password. **Populate these environment variables when using a mail server with authentication requirements**
+- `EMAIL_VERIFY`: Recipient of verification emails. This gives flexibility to Pretzel instance deployments. Three options are provided:
+  - `EMAIL_VERIFY=NONE`: No email verification of user sign up.
+  - `EMAIL_VERIFY=USER`: User receives verification email on sign up.
+  - `EMAIL_VERIFY=ADMIN`: Administration receives verification email on sign up.
+
+  By default, `EMAIL_VERIFY=ADMIN` is assumed unless overridden. If `EMAIL_VERIFY=ADMIN`, make sure to assign an environment variable for `EMAIL_ADMIN` **Assign the intended recipient of verifications for new users.**
 
 Refer to the installation methods below for instructions on how to specify these environment variables to launch your Pretzel instance.
 
@@ -75,64 +87,23 @@ Refer to the installation methods below for instructions on how to specify these
 
 ## Install Using Docker
 
-You can choose to install Pretzel with [Docker](https://www.docker.com/). This ensures that time spent managing project dependencies and configuration of the platform are minimised. *Currently, the frontend needs to be built from the project files, and then copied in to the backend directory. It is anticipated that this requirement will change in future releases.*
-
-### Dependencies
-
-#### Node.js and NPM
-
-NPM is the package manager for Node.js and allows easy installation of the tools required by this
-project. You can install Node.js and NPM using your native distribution package manager; for example, in
-Ubuntu:
+You can choose to install Pretzel with [Docker](https://www.docker.com/). This ensures that time spent managing project dependencies and configuration of the platform are minimised. The Dockerfile run with the command below at the root of the Pretzel project is designed to build the project resources and launch the API:
 
 ```sh
-sudo apt-get install nodejs npm
+docker build -t pretzel .
 ```
 
-Install project dependencies using `npm install` in each project folder:
+When starting the docker container, environment variables can be provided to configure the Pretzel instance for email and databases. Refer to the explanations of the environment variables in the <a href="#config">Configuration</a> section.
 
 ```sh
-# cd into Ember directory
-cd frontend
-# install Ember dependencies
-npm install
-bower install
-# cd into Express app directory
-cd ../backend
-# install dependencies
-npm install
+docker run -e API_PORT_EXT=3000 [more environment configuration here] pretzel
 ```
 
-Build the Pretzel ember.js frontend using `ember build` when in the `frontend` folder, and then copy the built site to the `backend\client` folder:
+Alternatively, you can start Pretzel in detached mode by adding the `-d` argument
 
 ```sh
-# cd into Ember directory
-cd frontend
-# build
-npm install
-bower install
-# cd into Express app directory
-cd ../backend
-# Install dependencies
-npm install
+docker run -e API_PORT_EXT=3000 [more environment configuration here] -d pretzel
 ```
-
-### Configuration
-
-The `backend/.env` file is used by Docker Compose to inject environment variables to both the Node.js and MongoDB processes at initialisation. This makes management of environment variables simpler than launching each process manually.
-
- ```
-API_HOST=example.com
-API_PORT_EXT=5000
-DB_PORT_EXT=27017
-DB_USER=Test # MONGO_INITDB_ROOT_USERNAME
-DB_PASS=Test # MONGO_INITDB_ROOT_PASSWORD
-EMAIL_FROM=test@example.com
-EMAIL_HOST=smtp.example.com
-EMAIL_PORT=25 
-```
-
-Refer to the explanations in the <a href="#config">Configuration</a>
 
 <a name="runm" />
 
