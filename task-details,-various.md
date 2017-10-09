@@ -9,7 +9,7 @@ Another alternative is to define blueprints for the alternatives; https://ember-
 
 ## themes :
 
-https://www.emberjsthemes.com/themes/view-theme.php?theme_id=1001
+http://www.emberjsthemes.com/themes/view-theme.php?theme_id=1001
 https://github.com/puikinsh/gentelella
 gentelella looks more refined than the emberjsthemes, but also seems more effort to integrate
 
