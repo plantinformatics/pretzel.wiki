@@ -1,4 +1,4 @@
-# Process for adding a new genetic map to pretzel
+# Process For Adding A New Genetic Map To Pretzel
 ## Find Maps to Load
 * Search the DAV127 maps data to identify new maps
 * Collate the passport information for the parents and the map
@@ -8,7 +8,9 @@
 ## Upload Map To Internal AgriBio Git Lab
 ## Upload Map to Pretzel Instance
 
-#Adding Physical Map
+***
+
+# Process For Adding A New Physical Map To Pretzel
 ## Format Map To Upload
 (ADD DESCRIPTION OF PHYSICAL MAP STRUCTURE AND EXAMPLE HERE)
 ## Collate and Format Annotation And other Track Data
