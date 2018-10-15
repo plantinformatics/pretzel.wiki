@@ -8,7 +8,8 @@ User Guide
 
 
 Developer Guide
-- [development-cycle](development-cycle)
+- [Development Cycle](development-cycle)
+- [Wiki Sidebars and subfolders](developer/Wiki-Sidebars-and-subfolders)
 
 Various Tasks
 - [[task : GUI panels]]
