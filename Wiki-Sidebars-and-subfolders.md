@@ -3,9 +3,9 @@
 Github wiki uses [Gollum](https://github.com/gollum/gollum/wiki).
 
 Pages are identified by a URL composed from their title, with spaces converted to '-'.  
-The page title namespace is flat - there is no folder heirarchy;  page titles are required to be globally unique.
+The page title namespace is flat - there is no folder hierarchy;  page titles are required to be globally unique.
 
-The wiki source files (markdown - .md) can be organised into a heirarchy of directories / folders.  
+The wiki source files (markdown - .md) can be organised into a hierarchy of directories / folders.  
 This does not impact the above scheme which relates page title to URL.
 
 By default, all wiki pages are shown in a 'Pages' sidebar.
