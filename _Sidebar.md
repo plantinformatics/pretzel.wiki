@@ -9,7 +9,7 @@ User Guide
 
 Developer Guide
 - [Development Cycle](development-cycle)
-- [Wiki Sidebars and subfolders](Wiki-Sidebars-and-subfolders)
+- [[Wiki Sidebars and subfolders]]
 
 Various Tasks
 - [[task : GUI panels]]
