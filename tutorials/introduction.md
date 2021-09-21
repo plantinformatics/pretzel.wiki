@@ -96,3 +96,66 @@ For the axis of a reference assembly, the axis title has for each dataset a cont
 
 <img src="images/axis_title_menu_refn.png">
 
+ 
+#### Alignment Paths
+
+(In SVG the lines between axes are implemented as <path> elements, and hence we tend to refer to the alignments as paths)
+
+The alignment paths between axes are based on either matching of feature names, which may be :
+- direct (green) : exactly the same name
+- alias (brown) : the feature names are different, but there is an alias which indicates that the names are equivalent.
+This may be a literal equivalence (2 names for the same thing), or a functional equivalence (2 features which are closely related).
+
+#### Split Axis 
+
+The axis may be opened by clicking this button in the axis title menu :
+
+[[/images/axis_title_menu_open.png]]
+
+The split axis displays a track for each dataset displayed on the axis.
+The track content changes as you zoom in, to display increasing level of resolution / detail.
+Initially, when zoomed out, it displays feature counts, then after zooming in past a threshold
+(View :  Binned Feature Counts : Threshold), it shows individual features.
+The detail increases as you zoom in, i.e. more features are requested from the server to maintain a useful density of information.  This is controlled by Paths : Sample : default 400, which also controls how many paths are requested and displayed.
+
+[[/images/axis_open_fc.png]]
+
+To select a section of the axis, move the mouse cursor over the axis, click and hold the left mouse button, drag it vertically to identify a region, then release the mouse button.  We use the term brushing to describe this (the graphic element which is sensitive to this action is called the brush).
+
+[[/images/axis_brush.png]]
+
+This will select the features in this region.
+They are highlighted on the axis with red circles.
+As necessary to make up the expected number of features it will send a request to the server for more features in this region for those datasets.
+
+The number of features and paths selected will be shown in the right panel :
+
+[[/images/images/right_panel_tab_counts.png]]
+
+
+Click on the Features tab to see the table of selected features :
+
+[[/images/right_panel_features.png]]
+
+Click on the Paths tab to see the table of selected paths :
+
+[[/images/right_panel_paths.png]]
+
+The width of the right panel can be adjusted by holding down Shift, clicking with the left mouse button and dragging left / right.
+
+[[/images/right_panel_resizer.png]]
+
+Scroll the table slightly side-to-side to update its width to fill out the increased width of the right panel.
+
+Click on the Zoom button to zoom in to the brushed region.
+
+[[/images/axis_zoom_button.png]]
+
+[[/images/axis_zoom.png]]
+
+
+
+To re-arrange axes : move the mouse cursor over the axis, hold Ctrl, click and hold the left mouse button, drag it to the next position, or to the target zone which is highlighted on the other axes, for stacking.
+
+[[/images/axis_stack.png]]
+
