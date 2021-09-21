@@ -38,7 +38,7 @@ Search Filter : narrows the list of datasets displayed.  (Currently case sensiti
 
 #####   Genetic Map
 list of genetic maps, with a 
-<img src="images/explorer_expand_dataset_plus.png">
+[[/images/explorer_expand_dataset_plus.png]]
 [+] beside each; click on the [+] to see the list of chromosomes or linkage groups in the genetic map.
 
 <img src="images/explorer_gm.png">
