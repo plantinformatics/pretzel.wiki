@@ -7,13 +7,9 @@
 
 Pretzel is an open-source web application platform to display and interactively navigate complex genetic datasets.
 
-Core software development work is provided by:
-- [AgriBio](http://www.agribio.com.au/), [Department of Economic Development, Jobs, Transport and Resources](http://economicdevelopment.vic.gov.au/) (DEDJTR), Victoria,
-  Australia;
-- [Commonwealth Scientific and Industrial Research Organisation](https://www.csiro.au/) (CSIRO), Canberra, Australia.
+Currently (2020-) funded and developed by Agriculture Victoria, Department of Jobs, Precincts and Regions (DJPR), Victoria, Australia.
 
-Project funding is provided by:
-- [Grains Research Development Corporation](https://grdc.com.au/) (GRDC).
+Previously (2016-2020) funded by the Grains Research Development Corporation (GRDC) and co-developed by Agriculture Victoria and CSIRO, Canberra, Australia.
 
 <a name="purpose" />
 
