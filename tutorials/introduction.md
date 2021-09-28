@@ -62,7 +62,6 @@ It has an ellipsis menu with some ownership controls :
 #####   Auto-expand
 
 If the search filter narrows the list of datasets to a small enough list, then the datasets will automatically be expanded, showing all chromosomes.  It is also possible to expand the chromosome list for all datasets using :
-
 <img src="images/explorer_expand_all_arrow.png">
 
 #####  Selected Dataset
@@ -109,7 +108,6 @@ This may be a literal equivalence (2 names for the same thing), or a functional 
 #### Split Axis 
 
 The axis may be opened by clicking this button in the axis title menu :
-
 [[/images/axis_title_menu_open.png]]
 
 The split axis displays a track for each dataset displayed on the axis.
@@ -130,7 +128,7 @@ As necessary to make up the expected number of features it will send a request t
 
 The number of features and paths selected will be shown in the right panel :
 
-[[/images/images/right_panel_tab_counts.png]]
+[[/images/right_panel_tab_counts.png]]
 
 
 Click on the Features tab to see the table of selected features :
@@ -141,9 +139,9 @@ Click on the Paths tab to see the table of selected paths :
 
 [[/images/right_panel_paths.png]]
 
-The width of the right panel can be adjusted by holding down Shift, clicking with the left mouse button and dragging left / right.
-
+The width of the right panel can be adjusted by moving the mouse cursor over this resize symbol
 [[/images/right_panel_resizer.png]]
+, holding down Shift, clicking with the left mouse button and dragging left / right.
 
 Scroll the table slightly side-to-side to update its width to fill out the increased width of the right panel.
 
