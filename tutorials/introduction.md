@@ -157,3 +157,6 @@ To re-arrange axes : move the mouse cursor over the axis, hold Ctrl, click and h
 
 [[/images/axis_stack.png]]
 
+<hr>
+[[./images_test/right_panel_resizer.png]]
+<img src="./images_test//right_panel_resizer.png">
