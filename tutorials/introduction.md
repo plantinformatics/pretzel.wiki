@@ -29,29 +29,78 @@ Data is organised in datasets, which contain blocks (usually chromosomes but can
   - Datasources : connect to additional Pretzel data servers to view multi-source data combined in a single graph
   - Datasets  : select datasets with the Dataset Explorer
 
+#### Data Sources
+
+Data can be accessed from multiple Pretzel servers.
+This tab lists connected data sources and provides a button to add/connect additional data sources.
+
+This button in the header tab of panel components enables them to be minimised, to gain more screen space for other components :
+
+[[/images/datasources.png]]
+
+After minimising the Data Sources component, only the header tab remains visible :
+
+[[/images/datasources_minimised.png]]
+
+
+
 #### Dataset Explorer
 
-Search Filter : narrows the list of datasets displayed.  (Currently case sensitive, next release will have a toggle).
+The Dataset Explorer is shown in the left panel, and is the default view when Pretzel is opened.
+At the top of the Dataset Explorer are :
+- a refresh button
+- an expand/collapse button to enable viewing the component
+- Search Filter
+- buttons for the data sources;  these are used to change between data sources (Pretzel servers), and the colour corresponds to the coloured circle which is shown beside the axis title when multiple data sources are in use.
 
+[[/images/explorer_top.png]]
 
-  tabs : Genetic Map / Genome / All Datasets
+##### Search Filter : narrows the list of datasets displayed.
+
+[[/images/explorer_search_filter.png]]
+
+Text typed into the search filter will be matched against the names of datasets, and those matching will be displayed in the dataset explorer.
+To show all datasets, simply clear the search filter input field.
+Multiple keywords may be entered, separated by spaces.  Datasets will be listed if their names match all or any of the keywords.
+
+The toggle buttons select whether the search filter is :
+- case sensitive
+- match all / any
+
+##### Tabs : Genetic Map / Genome / All Datasets
+[[/images/explorer_tabs.png]]
+Initially the explorer shows the 'All Datasets' tab, and it reverts to this tab after changing the search filter.
+The 'All Datasets' tab lists the datasets, optionally filtered by the search filter.
+Clicking on the
+[[/images/explorer_expand_dataset_plus.png]]
+button expands the dataset to show the chromosomes / Blocks which it contains data for.
+
+The other tabs are shown if there are datasets in that category which match the search filter.
 
 #####   Genetic Map
 list of genetic maps, with a 
 [[/images/explorer_expand_dataset_plus.png]]
-[+] beside each; click on the [+] to see the list of chromosomes or linkage groups in the genetic map.
+ beside each; click on the 
+[[/images/explorer_expand_dataset_plus.png]]
+ to see the list of chromosomes or linkage groups in the genetic map.
 
 <img src="images/explorer_gm.png">
 
-Beside each chromosome name a green [+] is shown, click on this to add that chromosome of the genetic map to the graph view.
+Beside each chromosome name a green [+]
+[[/images/explorer_green_plus.png]]
+ is shown, click on this to add that chromosome of the genetic map to the graph view.
 
 <img src="images/explorer_gm_open.png">
 
 
 #####   Genome
-datasets are grouped by reference assembly, and then by chromosome; click on the [+] to expand these;
+datasets are grouped by reference assembly, and then by chromosome; click on the 
+[[/images/explorer_expand_dataset_plus.png]]
+ to expand these;
 the 3rd level lists the datasets which provide data within that scope (reference : chromosome : )
-These have a green [+] beside them : click on it to add that chromosome of the dataset to the graph view
+These have a
+[[/images/explorer_green_plus.png]]
+ beside them : click on it to add that chromosome of the dataset to the graph view
 
 #####   All Datasets
 This tab lists all datasets, with a simple 2-level dataset / chromosome structure.
@@ -64,12 +113,16 @@ It has an ellipsis menu with some ownership controls :
 If the search filter narrows the list of datasets to a small enough list, then the datasets will automatically be expanded, showing all chromosomes.  It is also possible to expand the chromosome list for all datasets using :
 <img src="images/explorer_expand_all_arrow.png">
 
+This button is a toggle : click it again to collapse all datasets.
+
 #####  Selected Dataset
 The details of the currently-selected dataset are shown in the right panel :
 
 <img src="images/right_dataset_metadata.png">
 
 Clicking on a dataset in the Dataset Explorer will select it, as will clicking on the axis title or brshing the axis.
+
+---
 
 ####  Graph Display
 #####  Axis title
@@ -104,6 +157,22 @@ The alignment paths between axes are based on either matching of feature names, 
 - direct (green) : exactly the same name
 - alias (brown) : the feature names are different, but there is an alias which indicates that the names are equivalent.
 This may be a literal equivalence (2 names for the same thing), or a functional equivalence (2 features which are closely related).
+
+##### Matching of Feature names
+
+Pretzel allows datasets to define namespaces which provide a scope for Feature names.
+An example of a namespace is 90k.
+Within a namespace, 2 features (markers) are the same if they have the same name (or can be matched by alias, because markers sometimes have several names).
+
+The alignment query matches by namespace + name, so a 90k marker can't match with a gene, whose name is in a different namespace, e.g. "Triticum_aestivum_IWGSC_RefSeq_v1.0:Triticum_aestivum_IWGSC_RefSeq_v1.0_HC_annotation"
+
+That namespace name is a combination of the reference name "Triticum_aestivum_IWGSC_RefSeq_v1.0" and the type of data of the dataset "Triticum_aestivum_IWGSC_RefSeq_v1.0_HC_annotation", i.e. High Confidence gene annotation.
+
+So gene names from different references or different gene annotations won't match directly;  Pretzel also allows datasets to define aliases which allow Features with different names, in different namespaces, to be matched.
+This concept of "aliases" handles the difference of Gene IDs between genomes.
+One way to collate aliases is to align the protein sequence of genes e.g. in genome 1 with those in genome 2, and consider them “equivalent” above some threshold.
+This allows Pretzel to align between species, e.g. align IWGSC 7A HC genes with the genes in rice (Oryza sativa) 6 and 8.
+
 
 #### Split Axis 
 
@@ -157,6 +226,37 @@ To re-arrange axes : move the mouse cursor over the axis, hold Ctrl, click and h
 
 [[/images/axis_stack.png]]
 
+
+
 <hr>
-[[./images_test/right_panel_resizer.png]]
-<img src="./images_test//right_panel_resizer.png">
+
+#### Data Export
+
+##### Features table
+
+It is possible to make a rectangle selection, e.g. click in the Features table and Ctrl-A to 'Select All', the Ctrl-C to Copy the selection, and then paste into another application such as MS Excel.
+If pasted in a text editor the format will be TSV (tab-separated values); this can be used to paste into the upload (CSV) table.
+
+##### Paths table
+
+The same methods of copy/paste as for the Features Table can be used in the Paths Table,
+and also there is a 'CSV Download' button :
+
+[[/images/paths_table_top.png]]
+
+As described earlier, the amount of information shown on the axes, alignment paths, features table and paths table is controlled by the 'Paths : Sample' slider in the left View panel.
+To get all information available in the displayed scope, which is useful for data export, use the 'Get all brushed paths' button.
+
+##### SVG Image Export
+
+Screen grabs are normally PNG, which is a bitmap format so it is pixelated when zooming in.
+
+The Pretzel Graph is SVG, which is a vector format, and zooming in shows greater detail - the resolution is much higher (limited by the number precision of CPU / language).
+
+It is possible to save the Pretzel graph display as an SVG using a browser extension :
+
+Svg Export :
+[Chrome](https://chrome.google.com/webstore/detail/svg-export/naeaaedieihlkmdajjefioajbbdbdjgp)
+[Firefox](https://addons.mozilla.org/en-US/firefox/addon/svg-export/)
+
+Also (Chrome) : 'svg-grabber',  'Export SVG with Style'
