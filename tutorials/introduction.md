@@ -69,6 +69,7 @@ The toggle buttons select whether the search filter is :
 
 ##### Tabs : Genetic Map / Genome / All Datasets
 [[/images/explorer_tabs.png]]
+
 Initially the explorer shows the 'All Datasets' tab, and it reverts to this tab after changing the search filter.
 The 'All Datasets' tab lists the datasets, optionally filtered by the search filter.
 Clicking on the
