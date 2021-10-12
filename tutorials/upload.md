@@ -272,3 +272,122 @@ The 'User Guide' worksheet can be retained if it is a useful reference.
 [[/images/spreadsheet_gm_view.png]]
 
 ---
+
+##### QTL dataset upload
+
+QTL upload is a more complex dataset than Genetic Maps
+
+For a QTL the key columns required by Pretzel are :
+. Name, Chromosome, parentName, (start, end) and/or (Flanking Markers)
+
+Additional columns which are recognised : Trait,  Ref, Alt, SEQ.
+
+All columns, including these, are shown in the Features Table, when QTLs / features are selected using axis brush.
+The column headings of the feature table are the column headings from the spreadsheet,
+and they are the union of the columns for the currently selected features, so it is OK if some cells are blank for some features (e.g. QTLs).
+
+
+The spreadsheet template has these columns for the QTL worksheet :
+
+| Name | parentName | Chromosome | Ontology | Trait | Start | End | Flanking Markers | Reference | Sequence |
+| -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+
+
+The essential columns are highlighted with bold headers :
+
+| Name | parentName | Chromosome | Trait | Start | End | Flanking Markers |
+| -- | -- | -- | -- | -- | -- | -- |
+
+
+The position of the QTL can be identified by a combination of Start, End, Flanking Markers.
+End is optional.  Either Start or Flanking Markers is required.
+
+
+The following will step through the creation of a QTL dataset to illustrate the process.
+
+- open the template [MS Excel](https://github.com/plantinformatics/pretzel/blob/master/resources/data_templates/datasets.xltx)
+
+[[/images/spreadsheet_worksheets.png]]
+
+- this creates a new empty spreadsheet, Untitled1.
+
+[[/images/spreadsheet_template_all_worksheets.png]]
+
+[[/images/spreadsheet_worksheet_template_all_columns.png]]
+
+To get your spreadsheet into Pretzel format, it will need at least the Metadata worksheet from this empty spreadsheet.
+You can combine them either by copying the Metadata worksheet from this empty spreadsheet to your spreadsheet, or vice versa :
+
+- add your spreadsheet to the new spreadsheet, e.g. by copying the worksheet from your existing spreadsheet to the new spreadsheet.
+
+[[/images/spreadsheet_worksheet_copied_1.png]]
+[[/images/spreadsheet_worksheet_copied_2.png]]
+
+- change the name of the copied worksheet to : 'QTL| Your Dataset Name goes here '
+
+[[/images/spreadsheet_worksheet_qtl_rename.png]]
+[[/images/spreadsheet_worksheet_qtl_renamed.png]]
+
+- insert an empty row at the top of the worksheet, and copy the column headings from this worksheet from the Pretzel template : 'QTL| Template Map Dataset Name'
+to the copied worksheet (containing the data).
+
+[[/images/spreadsheet_worksheet_qtl_insert_row_for_headings.png]]
+[[/images/spreadsheet_worksheet_qtl_insert_headings_row.png]]
+
+The parentName can be defined in the Metadata worksheet;  in this case there are different parent references for the QTLs within the worksheet, so it is defined for each QTL row by adding a parentName column :
+
+[[/images/spreadsheet_worksheet_qtl_insert_parent_column.png]]
+
+Existing headings can be copied to the first row.  Currently punctuation is not supported in headings, so replace punctuation with e.g. underscore '_' :
+
+[[/images/spreadsheet_worksheet_rename_heading_punctuation.png]]
+[[/images/spreadsheet_worksheet_renamed_heading_punctuation.png]]
+
+- Use the column heading which Pretzel will recognise for the required columns :
+
+- Identify the 'Flanking Markers' column :
+
+[[/images/spreadsheet_worksheet_rename_heading_flankingMarkers.png]]
+
+- Identify the Chromosome column :
+
+[[/images/spreadsheet_worksheet_rename_heading_chromosome.png]]
+
+- Identify the Trait column :
+
+[[/images/spreadsheet_worksheet_qtl_rename_heading_trait.png]]
+
+- Identify the Sequence column :
+
+[[/images/spreadsheet_worksheet_rename_heading_sequence.png]]
+
+- Comment-out the original headings, if retaining them for reference (or delete the original headings row) :
+
+[[/images/spreadsheet_worksheet_comment_original_headings.png]]
+
+- Ontology is an optional column.  Identifying Trait by Ontology will allow for more effective search of the datasets.
+
+[[/images/spreadsheet_worksheet_qtl_insert_column_ontology.png]]
+
+- In this case the Ontology does not yet have any content, so it can be commented-out :
+
+[[/images/spreadsheet_worksheet_qtl_comment_column_heading_ontology.png]]
+
+- renaming a column heading :
+
+[[/images/spreadsheet_worksheet_qtl_rename_column_is_qtl.png]]
+
+- To identify the parentName, copy/paste some of the marker names :
+[[/images/spreadsheet_worksheet_marker_copy_for_search.png]]
+
+- and search for them using Feature Search (in the left panel) :
+
+[[/images/feature_search.png]]
+
+- Having identified the parent which the marker names refer to, fill the parentName column for those QTLs :
+
+[[/images/spreadsheet_qtl_parentName_fill.png]]
+
+[[/images/spreadsheet_qtl_parentName_filled.png]]
+
+---
