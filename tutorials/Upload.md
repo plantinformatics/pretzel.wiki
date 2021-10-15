@@ -308,7 +308,7 @@ End is optional.  Either Start or Flanking Markers is required.
 
 The following will step through the creation of a QTL dataset to illustrate the process.
 
-- open the template [MS Excel](https://github.com/plantinformatics/pretzel/blob/master/resources/data_templates/datasets.xltx)
+- open the template [MS Excel](https://github.com/plantinformatics/pretzel/raw/feature/qtlUpload/resources/data_templates/datasets.xltx)
 
 [[/images/spreadsheet_worksheets.png]]
 
@@ -317,6 +317,84 @@ The following will step through the creation of a QTL dataset to illustrate the 
 [[/images/spreadsheet_template_all_worksheets.png]]
 
 [[/images/spreadsheet_worksheet_template_all_columns.png]]
+
+Select the QTL worksheet and rename it to indicate your dataset name. Change the name from 'QTL| Template Map Dataset Name' to  'QTL| Your Dataset Name goes here '.
+
+[[/images/spreadsheet_worksheet_qtl_rename.png]]
+[[/images/spreadsheet_worksheet_qtl_renamed.png]]
+
+Make the same name change in the 'Metadata' worksheet, in the row which starts with 'Field' :
+
+[[/images/spreadsheet_metadata_qtl_rename.png]]
+
+In this example, the commonName value has been set to 'wheat', and the values in the other fields can be commented-out by inserting a leading '#', which means they will not be included in the dataset metadata.
+
+Delete the worksheets which are not required : 
+- 'Chromosome Renaming'
+- 'Chromosomes to Omit'
+- 'Map| Template Map Dataset Name'
+
+
+
+The QTL worksheet has these column headings :
+
+| Name | parentName | Chromosome | Start | End | Trait | Ontology |
+| -- | -- | -- | -- | -- | -- | -- |
+
+Paste in 1 row of some sample data, e.g. :
+
+| Name | parentName | Chromosome | Start | End | Trait | Ontology |
+| -- | -- | -- | -- | -- | -- | -- |
+| bc1 | Triticum_aestivum_IWGSC_RefSeq_v1.0 | 1A | 1000000 | 3000000 | bread crumb structure | CO_321:0000065 |
+
+Save the spreadsheet file, giving it a name and placing it in a folder you have created for your datasets.
+
+Drag & drop the spreadsheet file into the 'Upload Spreadsheets' tab in Pretzel, as described in
+[Uploading Datasets via Spreadsheet files](#uploading-datasets-via-spreadsheet-files)
+
+This message will be displayed below the 'Upload Spreadsheets' tab to indicate completion of the dataset upload :
+> Success
+> Dataset 'Quick - Triticum_aestivum_IWGSC_RefSeq_v1.0' Uploaded successfully
+
+[[/images/spreadsheet_qtl_quick_uploaded.png]]
+
+You can now see your dataset in the 'Dataset Explorer' tab.
+To see it easily, enter into the 'Search All Datasets' input field, part of the name you gave the dataset, in this case 'quick' :
+
+The dataset search is case-insensitive by default. You can change this by clicking on the 'Case insensitive' toggle to change it to 'sensitive'
+
+[[/images/spreadsheet_qtl_quick_explorer.png]]
+
+To view the chromosomes of the dataset (in this case just 1), click on the
+[[/images/explorer_expand_dataset_plus.png]]
+to expand the dataset contents.
+
+Click on the
+[[/images/explorer_green_plus.png]]
+button to add this Chromosome of the dataset to the graph view.
+
+The dataset is Private by default - that is it will only be visible to you.
+In the 'All Datasets' tab, there are controls to make the dataset Public, and also to delete it.
+
+Because the dataset is a QTL, it is also visible in the QTL tab :
+
+[[/images/spreadsheet_qtl_quick_explorer2.png]]
+
+By brushing on the axis around the position of the QTL, you can select it, which displays it in the 'Features Table' on the right side.
+
+[[/images/axis_qtl_brush.png]]
+
+[[/images/feature_table_qtl.png]]
+
+[[/images/feature_table_qtl2.png]]
+
+---
+
+## QTL dataset upload - Advanced Example
+
+In this example we will start from an existing spreadsheet and integrate it with the column headings and 'Metadata' worksheet required for a Pretzel spreadsheet upload.
+The example shows how to identify the key columns which Pretzel requires, and how to label the other columns, so that they will be included in the dataset update.
+
 
 To get your spreadsheet into Pretzel format, it will need at least the Metadata worksheet from this empty spreadsheet.
 You can combine them either by copying the Metadata worksheet from this empty spreadsheet to your spreadsheet, or vice versa :
