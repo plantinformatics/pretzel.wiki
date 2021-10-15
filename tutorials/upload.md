@@ -1,5 +1,4 @@
-
-### Uploading Datasets via Spreadsheet files
+# Uploading Datasets via Spreadsheet files
 
 This page covers upload via a spreadsheet file.
 
