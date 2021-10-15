@@ -1,18 +1,9 @@
-### Uploading Datasets
 
-Pretzel supports upload of datasets in several different formats :
-- copy/paste into a table
-- CSV file
-- JSON file
-- spreadsheet file : MS Excel (.xlsx) or Libre Office Calc (.ods)
-
-The first 3 formats are described in [Uploading Data](https://github.com/plantinformatics/pretzel-user-guide#uploading-data).
-
-For an overview of uploading datasets, see [[Uploading Data Overview]]
+### Uploading Datasets via Spreadsheet files
 
 This page covers upload via a spreadsheet file.
 
-#### Uploading Datasets via Spreadsheet files
+> For an overview of uploading datasets, see [[Importing Data]]
 
 Spreadsheet files can be uploaded into Pretzel via Drag-and-Drop into the Upload tab in the left panel :
 

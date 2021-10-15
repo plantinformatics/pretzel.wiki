@@ -17,7 +17,7 @@ Pretzel supports upload of datasets in several different formats :
 
 The first 3 formats are described in [Uploading Data](https://github.com/plantinformatics/pretzel-user-guide#uploading-data).
 
-Uploading via spreadsheet drag&drop is described in [Uploading Datasets via Spreadsheet files](upload)
+Uploading via spreadsheet drag&drop is described in [[Uploading Datasets via Spreadsheet files]]
 
 
 

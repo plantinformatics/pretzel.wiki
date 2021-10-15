@@ -3,7 +3,7 @@
 User Guide
 - [Pretzel User Guide](https://github.com/plantinformatics/pretzel-user-guide)
 - [[Exploring Datasets]]
-- [[Uploading Datasets Overview]]
+- [[Importing Data]]
 
 Advanced Topics
 - [[Getting Started]]
