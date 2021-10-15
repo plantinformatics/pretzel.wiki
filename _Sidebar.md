@@ -5,6 +5,10 @@ User Guide
 - [[Exploring Datasets]]
 - [[Importing Data]]
 
+Tutorials
+- [Pretzel Introduction / Workshop - Notes](Introduction)
+- [Uploading Datasets](Upload)
+
 Advanced Topics
 - [[Getting Started]]
 - [[Dataset Specification]]

@@ -1,3 +1,16 @@
+# Contents
+
+- [Uploading Datasets via Spreadsheet files](#uploading-datasets-via-spreadsheet-files)
+  - [Spreadsheet format and templates](#spreadsheet-format-and-templates)
+    - [Dataset worksheets](#dataset-worksheets-)
+    - [Example worksheet 'Metadata'](#example-worksheet-metadata--)
+    - [Example worksheet 'Chromosome Renaming'](#example-worksheet-chromosome-renaming)
+    - [Example worksheet 'Chromosomes to Omit'](#example-worksheet-chromosomes-to-omit)
+    - [Column names of the dataset worksheet types](#column-names-of-the-dataset-worksheet-types--)
+  - [Genetic Map dataset upload](#genetic-map-dataset-upload)
+  - [QTL dataset upload](#qtl-dataset-upload)
+
+
 # Uploading Datasets via Spreadsheet files
 
 This page covers upload via a spreadsheet file.
@@ -173,7 +186,7 @@ Pretzel recognised these column headings and assigns a specific role to them :
 
 ---
 
-##### Genetic Map dataset upload
+## Genetic Map dataset upload
 
 The simplest type of dataset upload is a genetic map, and the following will step through the creation of a genetic map dataset to illustrate the process, using this map [data](https://www.biorxiv.org/content/10.1101/740324v2). 
 
@@ -263,7 +276,7 @@ The 'User Guide' worksheet can be retained if it is a useful reference.
 
 ---
 
-##### QTL dataset upload
+## QTL dataset upload
 
 QTL upload is a more complex dataset than Genetic Maps
 
@@ -368,6 +381,7 @@ Existing headings can be copied to the first row.  Currently punctuation is not 
 [[/images/spreadsheet_worksheet_qtl_rename_column_is_qtl.png]]
 
 - To identify the parentName, copy/paste some of the marker names :
+
 [[/images/spreadsheet_worksheet_marker_copy_for_search.png]]
 
 - and search for them using Feature Search (in the left panel) :
