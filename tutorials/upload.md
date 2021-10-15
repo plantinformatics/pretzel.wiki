@@ -8,9 +8,9 @@ Pretzel supports upload of datasets in several different formats :
 
 The first 3 formats are described in [Uploading Data](https://github.com/plantinformatics/pretzel-user-guide#uploading-data).
 
-This page covers upload via a spreadsheet file.
+For an overview of uploading datasets, see [[Uploading Data Overview]]
 
-Command-line upload is also available, which is applicable when the file is very large or is located on the server; a brief description is given in [Importing-Data](https://github.com/plantinformatics/pretzel/wiki/Importing-Data)
+This page covers upload via a spreadsheet file.
 
 #### Uploading Datasets via Spreadsheet files
 

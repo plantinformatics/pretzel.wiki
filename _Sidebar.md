@@ -1,14 +1,17 @@
 [**HOME**](Home)
 
 User Guide
-- [[Dataset Specification]]
+- [Pretzel User Guide](https://github.com/plantinformatics/pretzel-user-guide)
 - [[Exploring Datasets]]
+- [[Uploading Datasets Overview]]
+
+Advanced Topics
 - [[Getting Started]]
-- [[Importing Data]]
+- [[Dataset Specification]]
 
 Developer Guide
 - [Development Cycle; Wiki Sidebars and subfolders](development-cycle)
 
 Task Planning
-- [task : GUI panels](task--GUI-panels)
-- [task:Adding Maps](https://github.com/plantinformatics/pretzel/wiki/task_planning/task%3AAdding-Maps)
+- [task : GUI panels](task-%3A-GUI-panels)
+- [task:Adding Maps](https://github.com/plantinformatics/pretzel/wiki/task%3AAdding-Maps)
