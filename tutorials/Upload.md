@@ -9,6 +9,7 @@
     - [Column names of the dataset worksheet types](#column-names-of-the-dataset-worksheet-types--)
   - [Genetic Map dataset upload](#genetic-map-dataset-upload)
   - [QTL dataset upload](#qtl-dataset-upload)
+  - [QTL dataset upload - Advanced Example](#qtl-dataset-upload---advanced-example)
 
 
 # Uploading Datasets via Spreadsheet files
@@ -320,8 +321,8 @@ The following will step through the creation of a QTL dataset to illustrate the 
 
 Select the QTL worksheet and rename it to indicate your dataset name. Change the name from 'QTL| Template Map Dataset Name' to  'QTL| Your Dataset Name goes here '.
 
-[[/images/spreadsheet_worksheet_qtl_rename.png]]
-[[/images/spreadsheet_worksheet_qtl_renamed.png]]
+[[/images/spreadsheet_worksheet_qtl_rename_quick.png]]
+[[/images/spreadsheet_worksheet_qtl_renamed_quick.png]]
 
 Make the same name change in the 'Metadata' worksheet, in the row which starts with 'Field' :
 
@@ -353,7 +354,7 @@ Drag & drop the spreadsheet file into the 'Upload Spreadsheets' tab in Pretzel, 
 [Uploading Datasets via Spreadsheet files](#uploading-datasets-via-spreadsheet-files)
 
 This message will be displayed below the 'Upload Spreadsheets' tab to indicate completion of the dataset upload :
-> Success
+> Success :
 > Dataset 'Quick - Triticum_aestivum_IWGSC_RefSeq_v1.0' Uploaded successfully
 
 [[/images/spreadsheet_qtl_quick_uploaded.png]]
@@ -373,14 +374,15 @@ Click on the
 [[/images/explorer_green_plus.png]]
 button to add this Chromosome of the dataset to the graph view.
 
-The dataset is Private by default - that is it will only be visible to you.
+The newly uploaded dataset is Private by default - i.e. it will only be visible to you.
 In the 'All Datasets' tab, there are controls to make the dataset Public, and also to delete it.
 
 Because the dataset is a QTL, it is also visible in the QTL tab :
 
 [[/images/spreadsheet_qtl_quick_explorer2.png]]
 
-By brushing on the axis around the position of the QTL, you can select it, which displays it in the 'Features Table' on the right side.
+After adding it to the graph view,
+by brushing on the axis around the position of the QTL, you can select it, which displays it in the 'Features Table' on the right side.
 
 [[/images/axis_qtl_brush.png]]
 
