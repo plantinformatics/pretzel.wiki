@@ -25,11 +25,10 @@ Click on Search in the left panel, which shows the 'Feature Search' component :
 
 [[/images/feature_search_initial.png]]
 
-Input the names of the markers you wish to search for in the 'Features Input' field :
+Input the names of the markers you wish to search for in the 'Features Input' field;
+Clicking on 'Search' will display a list of the chromosomes (Blocks) of Datasets which contain a Feature with a name in the search input text :
 
 [[/images/feature_search_1marker.png]]
-
-Clicking on 'Search' will display a list of the chromosomes (Blocks) of Datasets which contain a Feature with a name in the search input text.
 
 The number of matching features of each matched Block is shown.
 The Blocks are sorted with those with the most matches at the top (i.e. in descending order by this count)
@@ -67,7 +66,7 @@ Use the browser find text command (e.g. Ctrl-F, or Cmd-F on Mac) and paste in th
 
 [[/images/feature_table_find_marker.png]]
 
-It is also possible to locate the marker in the features table by clicking on the Feature column header which will sort the table on the Feature name values and scrolling to see the marker.
+It is also possible to locate the marker in the features table by clicking on the Feature column header which will sort the table on the Feature name values, and scrolling to see the marker.
 
 For the 2nd marker, use the same process : Ctrl-F to do a text search of the Features Table :
 
@@ -145,9 +144,7 @@ By clicking on the [[/images/explorer_green_plus.png]] button, the chosen blocks
 
 [[/images/feature_search_gene_added.png]]
 
-The matched gene will be displayed in the 
 
-[[/images/feature_search_gene_feature_table.png]]
 
 Click on the axis title to display the Axis Title Menu.
 
