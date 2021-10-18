@@ -1,3 +1,29 @@
+# Contents
+
+- [Pretzel Introduction / Workshop - Notes](#pretzel-introduction--workshop---notes)
+  - [Data Sources](#data-sources)
+  - [Dataset Explorer](#dataset-explorer)
+    - [Search Filter : narrows the list of datasets displayed.](#search-filter--narrows-the-list-of-datasets-displayed)
+    - [Tabs : Genetic Map / Genome / All Datasets](#tabs--genetic-map--genome--all-datasets)
+    - [Genetic Map](#genetic-map)
+    - [Genome](#genome)
+    - [All Datasets](#all-datasets)
+    - [Auto-expand](#auto-expand)
+    - [Selected Dataset](#selected-dataset)
+  - [Graph Display](#graph-display)
+    - [Axis title](#axis-title)
+    - [Axis title](#axis-title-1)
+  - [Alignment Paths](#alignment-paths)
+    - [Matching of Feature names](#matching-of-feature-names)
+  - [Split Axis](#split-axis)
+  - [Data Export](#data-export)
+    - [Features table](#features-table)
+    - [Paths table](#paths-table)
+    - [SVG Image Export](#svg-image-export)
+
+
+
+
 ### Pretzel Introduction / Workshop - Notes
 
 
