@@ -25,7 +25,8 @@ Click on Search in the left panel, which shows the 'Feature Search' component :
 
 [[/images/feature_search_initial.png]]
 
-Input the names of the markers you wish to search for in the 'Features Input' field;
+Input the names of the markers you wish to search for in the 'Features Input' field.
+
 Clicking on 'Search' will display a list of the chromosomes (Blocks) of Datasets which contain a Feature with a name in the search input text :
 
 [[/images/feature_search_1marker.png]]
