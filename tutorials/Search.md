@@ -59,9 +59,9 @@ Shift-clicking a feature highlight triangle will show a spanning line joining it
 
 Shift-clicking again will toggle this spanning line off for that feature.
 
-[[/images/feature_search_result_zoom.png]]
-
 It is likely that some of the Feature search results will be too close together for them to be distinguished, so zooming in will enable them to be clicked individually :
+
+[[/images/feature_search_result_zoom.png]]
 
 [[/images/feature_search_result_zoom_labelled.png]]
 
