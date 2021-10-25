@@ -1,6 +1,10 @@
 # Contents
 
 - [Sequence Search](#sequence-search)
+  - [Sequence Search input](#sequence-search-input)
+  - [Blast Output](#blast-output)
+  - [Blast Output displayed in the graph](#blast-output-displayed-in-the-graph)
+  - [Adding datasets to the graph view of Blast Output](#adding-datasets-to-the-graph-view-of-blast-output)
 
 ---
 
@@ -69,6 +73,11 @@ By clicking on then Blast Output dialog button :
 the result table will be shown in a full-width table modal dialog, displayed over the top of the graph :
 
 [[/images/sequence_search_blast_output_dialog.png]]
+
+Click on the
+[[/images/sequence_search_blast_output_dialog_close_button.png]]
+in the top-right corner of the Blast Output dialog will switch back to displaying the Blast Output in the left panel.
+
 
 ## Blast Output displayed in the graph
 
