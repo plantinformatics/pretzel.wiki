@@ -68,6 +68,7 @@ After minimising the Data Sources component, only the header tab remains visible
 
 [[/images/datasources_minimised.png]]
 
+For an explanation of how to simultaneously view datasets from multiple Pretzel servers, see [Multiple Pretzel Data Sources](#multiple-pretzel-data-sources).
 
 
 #### Dataset Explorer
