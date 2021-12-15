@@ -17,7 +17,7 @@ The DNA sequence to search for may be copy/pasted from an external data source s
 
 ## Sequence Search input
 
-The Search tab is in the left panel; it contains 'Feature Search' and 'DNA Sequence Blast Search ', which is half-way down the panel.
+The Search tab is in the left panel; it contains 'Feature Search' and 'DNA Sequence Blast Search', which is half-way down the panel.
 
 [[/images/left_panel_search.png]]
 
@@ -33,7 +33,7 @@ TAGACGAACCCTTCCGATGGAGACATGACGGGAACRAGCCACTGATTCTGAGGCGGAGGAGCACACCAGTT
 
 [[/images/sequence_search_input.png]]
 
-If the input does not match FASTA format, or does not have the required marker name, a message is displayed here :
+If the input does not match FASTA format, or does not have the expected FASTA header format, a message is displayed here :
 
 [[/images/sequence_search_input_warning.png]]
 
@@ -76,7 +76,7 @@ the result table will be shown in a full-width table modal dialog, displayed ove
 
 Click on the
 [[/images/sequence_search_blast_output_dialog_close_button.png]]
-in the top-right corner of the Blast Output dialog will switch back to displaying the Blast Output in the left panel.
+in the top-right corner of the Blast Output dialog to switch back to displaying the Blast Output in the left panel.
 
 
 ## Blast Output displayed in the graph
