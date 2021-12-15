@@ -5,6 +5,7 @@ User Guide / Tutorials
 - [Uploading Datasets](Upload)
 - [Search](Search)
 - [Sequence Search](Sequence-Search)
+- [Multiple Pretzel Data Sources](Datasources).
 
 Advanced Topics
 - [[Getting Started]]
