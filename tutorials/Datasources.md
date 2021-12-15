@@ -29,7 +29,7 @@ This is the same address as you would use to login directly to the other Pretzel
 
 [[/images/address_bar_url.png]]
 
-and this provides a simple way to enter the URL into the dialog, simply copy it from the address bar of your browser, where the history mechanism will auto-complete the URL.
+and this provides a simple way to enter the URL into the dialog : simply copy it from the address bar of your browser, where the history mechanism will auto-complete the URL.
 
 [[/images/new_datasource_addressbar_url.png]]
 
@@ -47,7 +47,7 @@ The password is the same as the password you would use if logging in to the serv
 
 After the Datasource is added, its name will be shown, with a coloured border, beside the name of your primary Pretzel server.
 
-Each server has a distinct border colour, which is used to identify datasets from that server :  when you have connected to a secondary server, a circle coloured with the identifying colour of the server is shown beside each dataset names in the graph.
+Each server has a distinct border colour, which is used to identify datasets from that server :  when you have connected to a secondary server, a circle coloured with the identifying colour of the server is shown beside each dataset name in the graph.
 
 [[/images/datasource_added.png]]
 
