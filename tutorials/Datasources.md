@@ -1,7 +1,8 @@
 # Contents
  - [Multiple Pretzel Data Sources](#multiple-pretzel-data-sources)
   - [Data Sources](#data-sources)
-  - [Viewing Datasets from multiple servers : Example](#viewing-datasets-from-multiple-servers--example)
+  - [Example: Connecting to 10 Wheat Genomes from plantinformatics.io](#example--connecting-to-10-wheat-genomes-from-plantinformatics-io)
+  - [Using Multiple Data Sources in Pretzel](#using-multiple-data-sources-in-pretzel)
 
 
 # Multiple Pretzel Data Sources
@@ -26,6 +27,9 @@ This will display the 'New Datasource' dialog.
 
 Enter the URL for the secondary Pretzel server into the field 'Host : Port'.
 This is the same address as you would use to login directly to the other Pretzel server,
+
+
+## Example: Connecting to 10 Wheat Genomes from plantinformatics.io
 
 [[/images/address_bar_url.png]]
 
@@ -61,7 +65,7 @@ This server selection also determines the server which is used for Feature Searc
 
 [[/images/search_datasource.png]]
 
-## Viewing Datasets from multiple servers : Example
+## Using Multiple Data Sources in Pretzel
 
 Having selected one of the connected Pretzel servers, you can add datasets from that server to the graph :
 
