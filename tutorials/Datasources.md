@@ -1,7 +1,7 @@
 # Contents
  - [Multiple Pretzel Data Sources](#multiple-pretzel-data-sources)
   - [Data Sources](#data-sources)
-  - [Example: Connecting to 10 Wheat Genomes from plantinformatics.io](#example--connecting-to-10-wheat-genomes-from-plantinformatics-io)
+  - [Example: Connecting to 10 Wheat Genomes from plantinformatics.io](#example-connecting-to-10-wheat-genomes-from-plantinformaticsio)
   - [Using Multiple Data Sources in Pretzel](#using-multiple-data-sources-in-pretzel)
 
 
@@ -26,13 +26,15 @@ This will display the 'New Datasource' dialog.
 [[/images/new_datasource_dialog.png]]
 
 Enter the URL for the secondary Pretzel server into the field 'Host : Port'.
-This is the same address as you would use to login directly to the other Pretzel server,
+This is the same address as you would use to login directly to the other Pretzel server.
 
 
 ## Example: Connecting to 10 Wheat Genomes from plantinformatics.io
 
 [[/images/address_bar_url.png]]
 
+If you have previously logged into another server and now wish to connect to it as a secondary,
+your browser address bar will retain a history of the URL,
 and this provides a simple way to enter the URL into the dialog : simply copy it from the address bar of your browser, where the history mechanism will auto-complete the URL.
 
 [[/images/new_datasource_addressbar_url.png]]
